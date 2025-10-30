@@ -1,0 +1,43 @@
+{
+  "name": "ecommerce-angular-app",
+  "version": "1.0.0",
+  "description": "Angular application for eCommerce API integration",
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve --hmr",
+    "build": "ng build",
+    "test": "ng test",
+    "lint": "ng lint",
+    "e2e": "ng e2e"
+  },
+  "private": true,
+  "dependencies": {
+    "@angular/common": "~14.0.0",
+    "@angular/compiler": "~14.0.0",
+    "@angular/core": "~14.0.0",
+    "@angular/forms": "~14.0.0",
+    "@angular/platform-browser": "~14.0.0",
+    "@angular/platform-browser-dynamic": "~14.0.0",
+    "@angular/router": "~14.0.0",
+    "@ngrx/effects": "^14.3.3",
+    "@ngrx/entity": "^14.3.3",
+    "@ngrx/store": "^14.3.3",
+    "@ngrx/store-devtools": "^14.3.3",
+    "bootstrap": "^5.3.7",
+    "rxjs": "~6.6.0",
+    "tslib": "^2.3.0",
+    "zone.js": "~0.11.4"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "~14.0.0",
+    "@angular/cli": "~14.0.0",
+    "@angular/compiler-cli": "~14.0.0",
+    "@types/jasmine": "~3.10.0",
+    "@types/jest": "^30.0.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "~12.11.1",
+    "jasmine-core": "^5.9.0",
+    "karma-jasmine": "^5.1.0",
+    "typescript": "~4.6.0"
+  }
+}

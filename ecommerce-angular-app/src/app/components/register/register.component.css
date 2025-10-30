@@ -1,0 +1,26 @@
+h2 { color: #1976d2; }
+form {
+  max-width: 400px;
+  margin: 0 auto;
+}
+label {
+  display: block;
+  margin-top: 10px;
+}
+input {
+  width: 100%;
+  padding: 6px;
+  margin-top: 2px;
+  box-sizing: border-box;
+}
+small {
+  color: #d32f2f;
+}
+button {
+  margin-top: 15px;
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+}
